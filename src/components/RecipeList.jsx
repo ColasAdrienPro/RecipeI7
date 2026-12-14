@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from 'react-router'
-import { mealsByCategoryQuery, searchQuery } from '../queries/mealquery'
+import { mealsByCategoryQuery, searchQuery } from '../queries/mealQuery'
 
 export default function RecipeList({ category, search = '', onPlan }) {
   const query = search.trim() ? searchQuery(search) : mealsByCategoryQuery(category)

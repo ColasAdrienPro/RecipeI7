@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import { categoriesQuery } from '../queries/mealquery'
+import { categoriesQuery } from '../queries/mealQuery'
 
 export default function CategoryFilter({ selected, onSelect }) {
   const { data: categories, isPending, isError } = useQuery(categoriesQuery())

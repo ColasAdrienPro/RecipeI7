@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link, useParams } from 'react-router'
-import { recipeQuery } from '../queries/mealquery'
+import { recipeQuery } from '../queries/mealQuery'
 import { getRecipeIngredients } from '../utils/recipeIngredients'
 
 export default function Recipe() {

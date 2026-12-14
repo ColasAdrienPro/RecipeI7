@@ -1,5 +1,5 @@
 import { useQuery } from '@tanstack/react-query'
-import { recipeQuery } from '../queries/mealquery'
+import { recipeQuery } from '../queries/mealQuery'
 import { selectAddPlannedRecipe } from '../store/plannedRecipeSlice'
 import { usePlannedRecipeStore } from '../store/usePlannedRecipeStore'
 import { getRecipeIngredients } from '../utils/recipeIngredients'
